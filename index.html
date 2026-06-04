@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Combo Facebook Ads cho ngành Giáo dục - InnoLabs</title>
+  <meta name="description" content="Hệ thống phễu quảng cáo 3 giai đoạn cho trung tâm giáo dục: lọc lead chất lượng, giảm CPL, tăng tỷ lệ chốt học viên. Đặt lịch tư vấn 1-1 miễn phí với InnoLabs.">
+  <meta name="robots" content="index,follow">
+  <!-- Favicon Mode C: data URI SVG ký tự đầu brand "I" trên gradient (thay bằng favicon thật khi có) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='64' y2='64'%3E%3Cstop stop-color='%230061ff'/%3E%3Cstop offset='1' stop-color='%2300c2ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Inter,sans-serif' font-weight='800' font-size='34' fill='white'%3EI%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '098765432124');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=098765432124&ev=PageView&noscript=1"/></noscript>
+
+  <style>
+    :root{--primary:#0061ff;--secondary:#00c2ff;--gradient:linear-gradient(135deg,#0061ff 0%,#00c2ff 100%);--gradient-soft:linear-gradient(135deg,rgba(0,97,255,0.08),rgba(0,194,255,0.08));--bg-primary:#fff;--bg-secondary:#f8fafc;--bg-tertiary:#f1f5f9;--text-primary:#0f172a;--text-secondary:#475569;--text-muted:#64748b;--glass-bg:rgba(255,255,255,0.7);--glass-shadow:0 8px 32px rgba(0,97,255,0.08);--glass-inset:inset 0 1px 0 rgba(255,255,255,0.6);--blob-opacity:0.35;--radius-md:12px;--radius-lg:16px;--radius-xl:20px;--radius-2xl:24px;--radius-pill:50px;--transition-normal:.3s ease;--transition-smooth:.4s cubic-bezier(.4,0,.2,1);--transition-slow:.8s cubic-bezier(.4,0,.2,1);}
+    [data-theme="dark"]{--bg-primary:#0a0f1c;--bg-secondary:#111827;--bg-tertiary:#1e293b;--text-primary:#f1f5f9;--text-secondary:#94a3b8;--text-muted:#94a3b8;--glass-bg:rgba(15,23,42,0.6);--glass-shadow:0 8px 32px rgba(0,0,0,0.3);--blob-opacity:0.2;}
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg-primary);color:var(--text-primary);line-height:1.6;overflow-x:hidden;transition:background .3s,color .3s}
+    .gradient-text{background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .reveal{opacity:0;transform:translateY(30px);transition:all var(--transition-slow)}
+    .reveal.active{opacity:1;transform:translateY(0)}
+    .container{max-width:1200px;margin:0 auto;padding:0 2rem}
+    section{padding:5.5rem 0;position:relative}
+    .section-tag{display:inline-block;background:var(--gradient-soft);color:var(--primary);padding:.5rem 1rem;border-radius:var(--radius-pill);font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:1rem}
+    .section-header{text-align:center;max-width:760px;margin:0 auto 3.5rem}
+    .section-header h2{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;letter-spacing:-.02em;margin-bottom:1rem;line-height:1.2}
+    .section-header p{color:var(--text-secondary);font-size:1.1rem}
+    .glass{background:var(--glass-bg);backdrop-filter:blur(20px) saturate(1.8);-webkit-backdrop-filter:blur(20px) saturate(1.8);border-radius:var(--radius-xl);box-shadow:var(--glass-shadow),var(--glass-inset)}
+
+    /* Background blobs */
+    .bg-decoration{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+    .bg-blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:var(--blob-opacity);animation:blobFloat 20s ease-in-out infinite}
+    .bg-blob-1{width:600px;height:600px;background:var(--primary);top:-200px;right:-200px}
+    .bg-blob-2{width:500px;height:500px;background:var(--secondary);bottom:-150px;left:-150px;animation-delay:-7s}
+    .bg-blob-3{width:400px;height:400px;background:var(--gradient);top:50%;left:50%;transform:translate(-50%,-50%);animation-delay:-14s}
+    @keyframes blobFloat{0%,100%{transform:translate(0,0) scale(1)}25%{transform:translate(30px,-30px) scale(1.05)}50%{transform:translate(-20px,20px) scale(.95)}75%{transform:translate(-30px,-20px) scale(1.02)}}
+
+    /* Header */
+    header{position:fixed;top:0;left:0;width:100%;z-index:1000;padding:.75rem 0;transition:all var(--transition-smooth)}
+    header.scrolled{background:var(--glass-bg);backdrop-filter:blur(20px) saturate(1.8);-webkit-backdrop-filter:blur(20px) saturate(1.8);box-shadow:0 4px 30px rgba(0,97,255,0.1)}
+    .header-container{max-width:1400px;margin:0 auto;padding:0 2rem;display:flex;justify-content:space-between;align-items:center}
+    .logo{display:inline-flex;align-items:center;text-decoration:none}
+    .logo-text{font-weight:800;font-size:1.35rem;letter-spacing:-.02em;color:var(--text-primary)}
+    .logo-text .gradient-text{font-weight:800}
+    .header-actions{display:flex;align-items:center;gap:.75rem}
+    .theme-toggle{width:40px;height:40px;border-radius:50%;border:none;background:var(--bg-tertiary);color:var(--text-primary);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s}
+    .theme-toggle:hover{color:var(--primary)}
+    .sun-icon{display:none}
+    [data-theme="dark"] .sun-icon{display:block}
+    [data-theme="dark"] .moon-icon{display:none}
+    .btn-primary{display:inline-flex;align-items:center;gap:.5rem;background:var(--gradient);color:#fff;padding:.9rem 1.75rem;border-radius:var(--radius-pill);text-decoration:none;font-weight:700;font-size:1rem;box-shadow:0 4px 16px rgba(0,97,255,.3);transition:all .3s;border:none;cursor:pointer;font-family:'Inter',sans-serif}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(0,97,255,.4)}
+    .btn-secondary{display:inline-flex;align-items:center;gap:.5rem;background:var(--glass-bg);color:var(--text-primary);backdrop-filter:blur(20px);padding:.9rem 1.75rem;border-radius:var(--radius-pill);text-decoration:none;font-weight:600;box-shadow:var(--glass-shadow);transition:all var(--transition-normal)}
+    .btn-secondary:hover{color:var(--primary);transform:translateY(-2px)}
+
+    /* Nav + drawer */
+    .nav-menu{display:flex;align-items:center;gap:.25rem;margin-right:.5rem}
+    .nav-link{padding:.55rem .9rem;border-radius:var(--radius-pill);color:var(--text-secondary);text-decoration:none;font-size:.92rem;font-weight:500;transition:all .25s;white-space:nowrap}
+    .nav-link:hover{color:var(--primary);background:var(--gradient-soft)}
+    .menu-toggle{display:none;width:40px;height:40px;border-radius:50%;border:none;background:var(--bg-tertiary);color:var(--text-primary);cursor:pointer;align-items:center;justify-content:center;transition:all .3s}
+    .menu-toggle:hover{color:var(--primary)}
+    .mobile-nav{position:fixed;top:0;right:0;width:280px;max-width:85vw;height:100vh;background:var(--bg-primary);box-shadow:-10px 0 40px rgba(0,0,0,.15);z-index:1100;transform:translateX(100%);transition:transform .35s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;padding:5rem 1.5rem 2rem}
+    .mobile-nav.open{transform:translateX(0)}
+    .mobile-nav .nav-link{padding:1rem;border-radius:var(--radius-md);font-size:1.05rem;font-weight:600;color:var(--text-primary)}
+    .mobile-nav .btn-primary{margin-top:1rem;justify-content:center}
+    .mobile-nav-close{position:absolute;top:1rem;right:1rem;width:40px;height:40px;border-radius:50%;border:none;background:var(--bg-tertiary);color:var(--text-primary);cursor:pointer;display:flex;align-items:center;justify-content:center}
+    .mobile-overlay{position:fixed;inset:0;background:rgba(0,0,0,.4);backdrop-filter:blur(4px);z-index:1050;opacity:0;pointer-events:none;transition:opacity .3s}
+    .mobile-overlay.open{opacity:1;pointer-events:auto}
+    @media(max-width:1024px){.nav-menu{display:none}.menu-toggle{display:flex}.btn-header-cta{padding:.7rem 1.1rem;font-size:.85rem}}
+    @media(max-width:768px){.btn-header-cta{display:none}}
+
+    /* Hero */
+    .hero{min-height:100vh;display:flex;align-items:center;padding:7rem 0 4rem;position:relative;overflow:hidden}
+    .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,97,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,97,255,.04) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse at center,black 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at center,black 30%,transparent 75%);pointer-events:none;animation:gridPulse 8s ease-in-out infinite}
+    @keyframes gridPulse{0%,100%{opacity:.6}50%{opacity:1}}
+    .hero-container{max-width:920px;margin:0 auto;text-align:center;position:relative;z-index:1;padding:0 2rem}
+    .hero h1{font-size:clamp(2.3rem,5vw,3.8rem);font-weight:800;letter-spacing:-.03em;line-height:1.12;margin-bottom:1.5rem}
+    .hero-desc{font-size:1.2rem;color:var(--text-secondary);max-width:720px;margin:0 auto 2rem}
+    .hero-cta{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:1.25rem}
+    .hero-trust{color:var(--text-muted);font-size:.92rem;display:flex;gap:1.25rem;justify-content:center;flex-wrap:wrap;align-items:center}
+    .hero-trust span{display:inline-flex;align-items:center;gap:.4rem}
+    .hero-trust svg{color:var(--primary)}
+
+    /* Pain cards */
+    .pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+    .pain-card{position:relative;padding:2rem;padding-right:4rem}
+    .pain-card .card-number{position:absolute;top:1.25rem;right:1.25rem;width:44px;height:44px;border-radius:50%;background:var(--gradient);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1rem;box-shadow:0 6px 16px rgba(0,97,255,.35);letter-spacing:.5px}
+    .pain-card h3{font-size:1.15rem;margin-bottom:.6rem;padding-right:1.5rem}
+    .pain-card p{color:var(--text-secondary);font-size:.97rem}
+    .cost-box{max-width:900px;margin:2.5rem auto 0;padding:2rem;border-radius:var(--radius-xl);background:var(--gradient-soft)}
+    .cost-box h3{text-align:center;font-size:1.2rem;margin-bottom:1.25rem}
+    .cost-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+    .cost-item{display:flex;gap:.6rem;align-items:flex-start;color:var(--text-secondary);font-size:.95rem}
+    .cost-item svg{color:var(--primary);flex-shrink:0;margin-top:2px}
+
+    /* Pillars (funnel) */
+    .pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem;margin-top:1rem}
+    .pillar-card{position:relative;padding:2.5rem 1.75rem 2rem;margin-top:1.5rem;text-align:center}
+    .pillar-badge{position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:var(--gradient);color:#fff;padding:.5rem 1.25rem;border-radius:var(--radius-pill);font-size:.78rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;box-shadow:0 6px 20px rgba(0,97,255,.4);white-space:nowrap}
+    .pillar-icon{width:56px;height:56px;margin:.5rem auto 1rem;border-radius:var(--radius-lg);background:var(--gradient-soft);color:var(--primary);display:flex;align-items:center;justify-content:center}
+    .pillar-card h3{font-size:1.15rem;margin-bottom:.6rem}
+    .pillar-card p{color:var(--text-secondary);font-size:.95rem}
+    .remarket-note{max-width:760px;margin:2rem auto 0;text-align:center;color:var(--text-secondary);font-size:1rem;display:flex;gap:.6rem;align-items:center;justify-content:center;flex-wrap:wrap}
+    .remarket-note svg{color:var(--primary)}
+
+    /* Combo features */
+    .combo-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.75rem}
+    .combo-card{padding:2.25rem}
+    .combo-card .combo-head{display:flex;align-items:center;gap:.85rem;margin-bottom:1.25rem}
+    .combo-card .combo-ic{width:48px;height:48px;border-radius:var(--radius-md);background:var(--gradient);color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .combo-card h3{font-size:1.25rem}
+    .combo-list{list-style:none}
+    .combo-list li{display:flex;gap:.7rem;align-items:flex-start;padding:.55rem 0;color:var(--text-secondary);font-size:.97rem}
+    .combo-list li svg{color:var(--primary);flex-shrisnk:0;margin-top:3px}
+
+    /* Why us */
+    .why-wrap{max-width:900px;margin:0 auto;text-align:center}
+    .why-wrap p{color:var(--text-secondary);font-size:1.1rem;margin-bottom:2rem}
+    .why-tags{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+    .why-tag{padding:.7rem 1.25rem;border-radius:var(--radius-pill);background:var(--glass-bg);box-shadow:var(--glass-shadow);font-weight:600;font-size:.95rem;display:inline-flex;align-items:center;gap:.5rem}
+    .why-tag svg{color:var(--primary)}
+
+    /* Stats */
+    .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;max-width:1000px;margin:0 auto}
+    .stat-card{padding:2rem 1.25rem;text-align:center}
+    .stat-number{font-size:2.4rem;font-weight:800;line-height:1;margin-bottom:.5rem;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .stat-label{color:var(--text-secondary);font-size:.92rem}
+    .stat-note{text-align:center;color:var(--text-muted);font-size:.85rem;margin-top:1.5rem}
+    .testimonial{max-width:760px;margin:2.5rem auto 0;padding:2.25rem}
+    .testimonial svg.quote{color:var(--primary);opacity:.5;margin-bottom:.75rem}
+    .testimonial p{font-size:1.1rem;color:var(--text-primary);font-style:italic;margin-bottom:1rem}
+    .testimonial .who{color:var(--text-muted);font-size:.92rem;font-weight:600}
+
+    /* Pricing */
+    .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;align-items:stretch}
+    .pricing-card{padding:2.25rem 1.75rem;text-align:center;position:relative;display:flex;flex-direction:column}
+    .pricing-card.featured{transform:scale(1.04)}
+    .pricing-badge{display:inline-block;background:var(--gradient);color:#fff;padding:.4rem 1rem;border-radius:var(--radius-pill);font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:1rem;align-self:center}
+    .pricing-card h3{font-size:1.3rem;margin-bottom:.35rem}
+    .pricing-sub{color:var(--text-muted);font-size:.88rem;margin-bottom:1rem;min-height:2.4em}
+    .pricing-price{font-size:2rem;font-weight:800;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.1;margin-bottom:.25rem}
+    .pricing-price small{font-size:.95rem;font-weight:600;-webkit-text-fill-color:var(--text-muted);color:var(--text-muted)}
+    .pricing-note{color:var(--text-muted);font-size:.82rem;margin-bottom:1.25rem}
+    .pricing-includes{text-align:left;list-style:none;margin:0 0 1.5rem;flex-grow:1}
+    .pricing-includes li{padding:.5rem 0;display:flex;gap:.6rem;align-items:flex-start;color:var(--text-secondary);font-size:.93rem}
+    .pricing-includes li svg{color:var(--primary);flex-shrink:0;margin-top:3px}
+    .pricing-mgmt{max-width:900px;margin:2.5rem auto 0;padding:1.75rem 2rem;border-radius:var(--radius-xl);background:var(--gradient-soft)}
+    .pricing-mgmt h4{text-align:center;margin-bottom:1rem;font-size:1.05rem}
+    .mgmt-rows{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+    .mgmt-chip{background:var(--bg-primary);padding:.5rem 1rem;border-radius:var(--radius-pill);font-size:.88rem;color:var(--text-secondary);font-weight:500}
+    .mgmt-chip b{color:var(--primary)}
+
+    /* Commitment */
+    .commit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:1000px;margin:0 auto}
+    .commit-card{padding:2rem;text-align:center}
+    .commit-ic{width:56px;height:56px;margin:0 auto 1rem;border-radius:50%;background:var(--gradient-soft);color:var(--primary);display:flex;align-items:center;justify-content:center}
+    .commit-card h3{font-size:1.1rem;margin-bottom:.5rem}
+    .commit-card p{color:var(--text-secondary);font-size:.95rem}
+
+    /* FAQ */
+    .faq-container{max-width:800px;margin:0 auto}
+    .faq-item{background:var(--glass-bg);backdrop-filter:blur(20px);border-radius:var(--radius-lg);box-shadow:var(--glass-shadow);margin-bottom:1rem;overflow:hidden}
+    .faq-question{width:100%;padding:1.25rem 1.5rem;background:none;border:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;font-family:'Inter',sans-serif;font-weight:600;color:var(--text-primary);font-size:1.03rem;text-align:left}
+    .faq-question svg{transition:transform var(--transition-normal);flex-shrink:0;color:var(--primary)}
+    .faq-item.open .faq-question svg{transform:rotate(180deg)}
+    .faq-answer{max-height:0;overflow:hidden;transition:max-height var(--transition-smooth);padding:0 1.5rem}
+    .faq-item.open .faq-answer{max-height:420px;padding:0 1.5rem 1.25rem}
+    .faq-answer p{color:var(--text-secondary);line-height:1.7}
+
+    /* Final CTA */
+    .final-cta-container{max-width:920px;margin:0 auto;background:var(--gradient);color:#fff;padding:3.5rem 2rem;border-radius:var(--radius-2xl);text-align:center}
+    .final-cta-container h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:700;margin-bottom:1rem}
+    .final-cta-container p{opacity:.95;margin-bottom:1.5rem;font-size:1.1rem}
+    .btn-white{display:inline-flex;align-items:center;gap:.5rem;background:#fff;color:var(--primary);padding:.95rem 2.25rem;border-radius:var(--radius-pill);text-decoration:none;font-weight:700;transition:transform var(--transition-normal)}
+    .btn-white:hover{transform:translateY(-3px)}
+
+    /* Form */
+    .form-section{position:relative}
+    .form-wrapper{max-width:600px;margin:0 auto}
+    .form-container{padding:2.5rem}
+    .form-title{text-align:center;font-size:1.5rem;font-weight:800;margin-bottom:.5rem;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .form-subtitle{text-align:center;color:var(--text-secondary);margin-bottom:1.5rem}
+    .form-group{margin-bottom:1.25rem}
+    .form-group label{display:block;font-weight:600;margin-bottom:.5rem;font-size:.9rem}
+    .form-group input,.form-group select,.form-group textarea{width:100%;padding:.85rem 1rem;background:var(--bg-primary);color:var(--text-primary);border:1.5px solid var(--bg-tertiary);border-radius:var(--radius-md);font-family:inherit;font-size:1rem;transition:all .3s}
+    .form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(0,97,255,.1)}
+    .form-group input.error,.form-group select.error{border-color:#ef4444}
+    .form-error{display:none;color:#ef4444;font-size:.82rem;margin-top:.35rem}
+    .form-group.has-error .form-error{display:block}
+    .hp-field{position:absolute;left:-9999px;opacity:0;pointer-events:none}
+    .form-submit{width:100%;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--gradient);color:#fff;border:none;padding:1rem 1.5rem;border-radius:var(--radius-pill);font-family:inherit;font-weight:700;font-size:1rem;cursor:pointer;transition:all .3s;box-shadow:0 4px 16px rgba(0,97,255,.3)}
+    .form-submit:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(0,97,255,.4)}
+    .form-submit:disabled{opacity:.7;cursor:not-allowed;transform:none}
+    .form-submit .spinner{display:none}
+    .form-submit.loading .btn-text,.form-submit.loading .btn-icon{display:none}
+    .form-submit.loading .spinner{display:block;animation:spin 1s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .form-note{text-align:center;color:var(--text-muted);font-size:.82rem;margin-top:1rem}
+    .form-fields.hidden{display:none}
+    .form-thanks{display:none;text-align:center;padding:2rem 0}
+    .form-thanks.active{display:block;animation:fadeInUp .5s ease}
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    .confirmed-icon{width:72px;height:72px;margin:0 auto 1rem;border-radius:50%;background:var(--gradient);color:#fff;display:flex;align-items:center;justify-content:center}
+    .form-thanks h3{margin-bottom:.5rem}
+    .form-thanks p{color:var(--text-secondary)}
+
+    /* Footer */
+    footer{background:var(--bg-secondary);padding:3.5rem 0 2rem;margin-top:2rem}
+    .footer-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;max-width:1200px;margin:0 auto;padding:0 2rem}
+    .footer-brand .logo-text{font-size:1.4rem;display:inline-block;margin-bottom:.85rem}
+    .footer-brand p{color:var(--text-secondary);font-size:.9rem;margin-bottom:.5rem}
+    .footer-brand .addr{display:flex;gap:.5rem;align-items:flex-start;margin-bottom:.5rem}
+    .footer-brand .addr svg{color:var(--primary);flex-shrink:0;margin-top:3px}
+    .footer-col h4{font-size:1rem;margin-bottom:1rem}
+    .footer-col a{display:block;color:var(--text-secondary);text-decoration:none;font-size:.9rem;margin-bottom:.6rem;transition:color .3s}
+    .footer-col a:hover{color:var(--primary)}
+    .footer-bottom{max-width:1200px;margin:2.5rem auto 0;padding:1.5rem 2rem 0;text-align:center}
+    .footer-copy{color:var(--text-muted);font-size:.85rem}
+    @media(max-width:900px){.footer-top{grid-template-columns:1fr 1fr}}
+
+    /* Responsive */
+    @media(max-width:1024px){.header-container{padding:0 1.25rem}.pain-grid,.pillar-grid,.commit-grid{grid-template-columns:1fr 1fr}.stats-grid{grid-template-columns:1fr 1fr}.pricing-grid{grid-template-columns:1fr}.pricing-card.featured{transform:none}}
+    @media(max-width:768px){
+      .bg-blob-1{width:300px;height:300px;top:-100px;right:-100px}
+      .bg-blob-2{width:250px;height:250px;bottom:-80px;left:-80px}
+      .bg-blob-3{width:200px;height:200px}
+      .container{padding:0 1.25rem}
+      section{padding:4rem 0}
+      .hero{padding:6rem 0 3rem;min-height:auto}
+      .hero-desc{font-size:1.05rem}
+      .hero-cta{flex-direction:column;align-items:stretch;padding:0 .5rem}
+      .hero-cta .btn-primary,.hero-cta .btn-secondary{justify-content:center;width:100%}
+      .pain-grid,.pillar-grid,.combo-grid,.commit-grid,.cost-list,.stats-grid{grid-template-columns:1fr}
+      .form-container{padding:1.5rem}
+      .card-number{width:38px;height:38px;font-size:.9rem}
+      .header-container{padding:0 1rem}
+      .logo-text{font-size:1.2rem}
+      .theme-toggle{width:36px;height:36px}
+      .form-group input,.form-group select{font-size:16px}
+      .footer-top{grid-template-columns:1fr;gap:1.5rem}
+    }
+    @media(max-width:480px){.hero h1{font-size:1.85rem;line-height:1.2}.form-container{padding:1.25rem}}
+  </style>
+</head>
+<body>
+  <div class="bg-decoration">
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
+    <div class="bg-blob bg-blob-3"></div>
+  </div>
+
+  <header id="header">
+    <div class="header-container">
+      <a href="#" class="logo">
+        <span class="logo-text">Inno<span class="gradient-text">Labs</span></span>
+      </a>
+      <nav class="nav-menu" id="navMenu" aria-label="Menu chính">
+        <a href="#problem" class="nav-link">Vấn đề</a>
+        <a href="#funnel" class="nav-link">Giải pháp</a>
+        <a href="#combo" class="nav-link">Combo</a>
+        <a href="#pricing" class="nav-link">Bảng giá</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Đổi chủ đề">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#form" class="btn-primary btn-header-cta">Đặt lịch tư vấn</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <aside class="mobile-nav" id="mobileNav" aria-label="Menu di động">
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Đóng menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <a href="#problem" class="nav-link">Vấn đề</a>
+    <a href="#funnel" class="nav-link">Giải pháp</a>
+    <a href="#combo" class="nav-link">Combo</a>
+    <a href="#pricing" class="nav-link">Bảng giá</a>
+    <a href="#faq" class="nav-link">FAQ</a>
+    <a href="#form" class="btn-primary">Đặt lịch tư vấn</a>
+  </aside>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-container">
+      <span class="section-tag reveal">Combo Facebook Ads - Ngành Giáo dục</span>
+      <h1 class="reveal">Bạn không thiếu tiền chạy ads.<br>Bạn thiếu một <span class="gradient-text">hệ thống biến lead thành học viên.</span></h1>
+      <p class="hero-desc reveal">Phễu quảng cáo 3 giai đoạn, content thương hiệu đồng bộ và tối ưu chuyển đổi chuẩn ngành giáo dục. Trọn gói trong một combo Facebook.</p>
+      <div class="hero-cta reveal">
+        <a href="#form" class="btn-primary">Đặt lịch tư vấn miễn phí</a>
+        <a href="#funnel" class="btn-secondary">Xem cách vận hành</a>
+      </div>
+      <div class="hero-trust reveal">
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Tư vấn 30 phút</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Không ràng buộc</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>Audit nhanh fanpage hiện tại</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section id="problem">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Vấn đề</span>
+        <h2>Tiền ads vẫn ra đều mỗi ngày. <span class="gradient-text">Lead chất lượng thì không.</span></h2>
+        <p>Bạn đã từng ở đây: ngân sách bơm đều, page đăng bài đều, nhưng lead về toàn số rác, tài khoản clone, người nhắn rồi mất hút. CPL tháng sau cao hơn tháng trước. Sale thì không có gì trong tay để chốt.</p>
+      </div>
+      <div class="pain-grid">
+        <div class="pain-card glass reveal">
+          <span class="card-number">01</span>
+          <h3>Lead rác, clone, ảo</h3>
+          <p>Form về đều nhưng phần lớn là số rác hoặc tài khoản clone. Sale gọi 10 cuộc, kết nối được 2.</p>
+        </div>
+        <div class="pain-card glass reveal">
+          <span class="card-number">02</span>
+          <h3>CPL leo thang</h3>
+          <p>Chi phí mỗi lead tháng sau cao hơn tháng trước, trong khi tỷ lệ chốt không nhúc nhích.</p>
+        </div>
+        <div class="pain-card glass reveal">
+          <span class="card-number">03</span>
+          <h3>Page đăng đều, không ra lead</h3>
+          <p>Quảng cáo chạy đơn lẻ, không phễu, không remarketing, không content xây niềm tin trước khi đẩy form.</p>
+        </div>
+      </div>
+      <div class="cost-box reveal">
+        <h3>Cái giá của việc để nguyên hiện trạng</h3>
+        <div class="cost-list">
+          <div class="cost-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span>Mỗi lead rác bạn vẫn trả tiền hiển thị như một lead thật.</span></div>
+          <div class="cost-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 9l-5 5-3-3-4 4"/></svg><span>Mỗi ngày không có remarketing, bạn bỏ rơi người đã quan tâm nhưng chưa kịp để lại thông tin.</span></div>
+          <div class="cost-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg><span>CPL tăng mà tỷ lệ chốt không đổi, lợi nhuận trên mỗi học viên mỏng dần.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUNNEL / SOLUTION -->
+  <section id="funnel" style="background:var(--bg-secondary)">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Giải pháp</span>
+        <h2>Không phải "chạy ads thuê". <span class="gradient-text">Đây là hệ thống tăng trưởng có cấu trúc.</span></h2>
+        <p>Quảng cáo không còn là vài bài đẩy tiền rời rạc. Bạn nhận một cỗ máy gồm ba lớp hoạt động đồng bộ theo phễu TOFU - MOFU - BOFU.</p>
+      </div>
+      <div class="pillar-grid">
+        <div class="pillar-card glass reveal">
+          <span class="pillar-badge">Giai đoạn 01</span>
+          <div class="pillar-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+          <h3>TOFU - Tiếp cận</h3>
+          <p>Tiếp cận đúng phụ huynh và học viên tiềm năng theo độ tuổi, khu vực, hành vi và sở thích sát ngành.</p>
+        </div>
+        <div class="pillar-card glass reveal">
+          <span class="pillar-badge">Giai đoạn 02</span>
+          <div class="pillar-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <h3>MOFU - Nuôi dưỡng</h3>
+          <p>Nuôi nhóm đã quan tâm bằng content xây niềm tin, kéo họ lại gần quyết định thay vì bỏ rơi giữa đường.</p>
+        </div>
+        <div class="pillar-card glass reveal">
+          <span class="pillar-badge">Giai đoạn 03</span>
+          <div class="pillar-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+          <h3>BOFU - Chuyển đổi</h3>
+          <p>Đẩy form và messenger đúng thời điểm khách sẵn sàng, đo lường tới tận lượt học thử.</p>
+        </div>
+      </div>
+      <p class="remarket-note reveal">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+        Cộng remarketing vòng lại để không bỏ sót người đã tương tác, và A/B test caption - hình ảnh - video để tăng CTR cùng tỷ lệ nhấn form.
+      </p>
+    </div>
+  </section>
+
+  <!-- COMBO -->
+  <section id="combo">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Trong combo có gì</span>
+        <h2>Một combo. <span class="gradient-text">Trọn bộ thứ một chiến dịch giáo dục cần.</span></h2>
+        <p>Từ bộ nhận diện, content, chatbot tới vận hành ads hiệu suất. Bạn không phải ghép nối nhiều đầu mối.</p>
+      </div>
+      <div class="combo-grid">
+        <div class="combo-card glass reveal">
+          <div class="combo-head">
+            <span class="combo-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></span>
+            <h3>Combo Facebook 12 Post</h3>
+          </div>
+          <ul class="combo-list">
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Bộ frame thương hiệu + cover page chiến dịch đồng bộ nhận diện</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>12 bài content trọn gói (nội dung + thiết kế, ~4 ảnh/bài hoặc quy đổi video)</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Setup chatbot trả lời và lọc khách tự động</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Setup và tối ưu toàn diện Fanpage</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Seeding khởi động: +300 like page, +100 like bài quảng cáo, +500 like bài daily</li>
+          </ul>
+        </div>
+        <div class="combo-card glass reveal">
+          <div class="combo-head">
+            <span class="combo-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="14" y="8" width="3" height="10"/></svg></span>
+            <h3>Gói Facebook Ads</h3>
+          </div>
+          <ul class="combo-list">
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Target theo độ tuổi, khu vực, hành vi và sở thích sát tệp ngành giáo dục</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Xây phễu 3 giai đoạn TOFU/MOFU/BOFU + remarketing</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>A/B test caption, hình ảnh, video để tăng CTR và tỷ lệ nhấn form</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Theo dõi KPI lõi: CTR, CPL, lượt Messenger/landing, chuyển đổi học thử</li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Tối ưu liên tục theo ROI, không set rồi để đó</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="why" style="background:var(--bg-secondary)">
+    <div class="container">
+      <div class="why-wrap reveal">
+        <span class="section-tag">Vì sao InnoLabs</span>
+        <h2 style="font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;margin-bottom:1rem;line-height:1.2">Chúng tôi không làm marketing chung chung. <span class="gradient-text">Chúng tôi làm cho ngành giáo dục.</span></h2>
+        <p>Pain của trung tâm ngoại ngữ khác trung tâm du học, khác đào tạo nghề. Lead rác ở mỗi ngành đến từ một lỗ hổng phễu khác nhau. InnoLabs đã triển khai combo này trên nhiều mô hình giáo dục, cùng một bộ khung phễu, tinh chỉnh thông điệp theo từng nhóm khách.</p>
+        <div class="why-tags">
+          <span class="why-tag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>Ngoại ngữ</span>
+          <span class="why-tag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Du học / XKLĐ</span>
+          <span class="why-tag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>Đào tạo nghề</span>
+          <span class="why-tag"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v4"/></svg>Kỹ năng mềm</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS / STATS -->
+  <section id="results">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Kết quả</span>
+        <h2>Khác biệt nằm ở <span class="gradient-text">con số sau 30 ngày.</span></h2>
+        <p>Các chỉ số minh hoạ định hướng tối ưu. Vui lòng thay bằng số liệu thực tế của chiến dịch trước khi public.</p>
+      </div>
+      <div class="stats-grid" id="statsGrid">
+        <div class="stat-card glass reveal"><div class="stat-number" data-count="3" data-suffix=" giai đoạn">0</div><div class="stat-label">Phễu TOFU - MOFU - BOFU</div></div>
+        <div class="stat-card glass reveal"><div class="stat-number" data-count="12" data-suffix=" bài">0</div><div class="stat-label">Content/tháng trọn gói</div></div>
+        <div class="stat-card glass reveal"><div class="stat-number" data-count="4" data-suffix="+">0</div><div class="stat-label">Mô hình giáo dục đã triển khai</div></div>
+        <div class="stat-card glass reveal"><div class="stat-number" data-count="24" data-suffix="/7">0</div><div class="stat-label">Theo dõi và tối ưu KPI</div></div>
+      </div>
+      <p class="stat-note">[Điền số thật] Thay 4 chỉ số trên bằng kết quả thực tế: CPL trước/sau, số lead thật, tỷ lệ chốt học viên.</p>
+      <div class="testimonial glass reveal">
+        <svg class="quote" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+        <p>"[Điền testimonial thật] Trích một câu nhận xét của khách kèm tên đơn vị và kết quả cụ thể. Một câu thật có tên người mạnh hơn mười dòng khen chung chung."</p>
+        <div class="who">- [Tên người], [Chức vụ] tại [Tên trung tâm]</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" style="background:var(--bg-secondary)">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Bảng giá</span>
+        <h2>Chọn mức phù hợp với <span class="gradient-text">giai đoạn của bạn.</span></h2>
+        <p>Giá tham khảo. Mức cuối cùng tuỳ theo ngân sách ads và nhu cầu, sẽ chốt trong buổi tư vấn.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card glass reveal">
+          <h3>Khởi động</h3>
+          <p class="pricing-sub">Cho đơn vị bắt đầu nghiêm túc với Facebook</p>
+          <div class="pricing-price">4.999.999đ<small>/tháng</small></div>
+          <p class="pricing-note">Combo content nền tảng</p>
+          <ul class="pricing-includes">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Combo Facebook 12 Post</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Setup chatbot + Fanpage</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Seeding khởi động</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Báo cáo cơ bản</li>
+          </ul>
+          <a href="#form" class="btn-secondary" style="justify-content:center">Tư vấn gói này</a>
+        </div>
+        <div class="pricing-card featured glass reveal">
+          <span class="pricing-badge">Khuyên dùng</span>
+          <h3>Tăng trưởng</h3>
+          <p class="pricing-sub">Content + vận hành ads phễu đầy đủ</p>
+          <div class="pricing-price">Theo nhu cầu</div>
+          <p class="pricing-note">Combo + Ads + tối ưu KPI</p>
+          <ul class="pricing-includes">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Toàn bộ gói Khởi động</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Vận hành Facebook Ads phễu 3 giai đoạn</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Chăm sóc và tối ưu Fanpage</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>A/B test + báo cáo KPI đầy đủ</li>
+          </ul>
+          <a href="#form" class="btn-primary" style="justify-content:center">Đặt lịch tư vấn</a>
+        </div>
+        <div class="pricing-card glass reveal">
+          <h3>Bứt phá</h3>
+          <p class="pricing-sub">Cho đơn vị scale ngân sách mạnh</p>
+          <div class="pricing-price">Theo ngân sách</div>
+          <p class="pricing-note">Tối ưu chuyên sâu + chiến lược</p>
+          <ul class="pricing-includes">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Toàn bộ gói Tăng trưởng</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Báo cáo KPI chuyên sâu</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Tư vấn chiến lược đa kênh</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Ưu tiên hỗ trợ</li>
+          </ul>
+          <a href="#form" class="btn-secondary" style="justify-content:center">Tư vấn gói này</a>
+        </div>
+      </div>
+      <div class="pricing-mgmt reveal">
+        <h4>Phí quản trị ngân sách Ads theo bậc</h4>
+        <div class="mgmt-rows">
+          <span class="mgmt-chip">Dưới 15tr: <b>phí sàn 3.000.000đ</b></span>
+          <span class="mgmt-chip">15 - 30tr: <b>20%</b></span>
+          <span class="mgmt-chip">30 - 50tr: <b>17%</b></span>
+          <span class="mgmt-chip">50 - 80tr: <b>15%</b></span>
+          <span class="mgmt-chip">80 - 150tr: <b>12%</b></span>
+          <span class="mgmt-chip">Trên 150tr: <b>10%</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMITMENT -->
+  <section id="commit">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Cam kết</span>
+        <h2>Bạn không phải <span class="gradient-text">đặt cược mù.</span></h2>
+      </div>
+      <div class="commit-grid">
+        <div class="commit-card glass reveal">
+          <div class="commit-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 9l-5 5-3-3-4 4"/></svg></div>
+          <h3>Báo cáo minh bạch theo tuần</h3>
+          <p>CTR, CPL, số lead, tỷ lệ chuyển đổi. Bạn nhìn thấy tiền đi đâu, không mơ hồ.</p>
+        </div>
+        <div class="commit-card glass reveal">
+          <div class="commit-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg></div>
+          <h3>Tối ưu liên tục</h3>
+          <p>Đội ngũ tinh chỉnh theo chỉ số mỗi tuần, không có chuyện set rồi để đó.</p>
+        </div>
+        <div class="commit-card glass reveal">
+          <div class="commit-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Người trực tiếp vận hành tư vấn</h3>
+          <p>Bạn làm việc với người chạy chiến dịch thật, không qua trung gian bán hàng.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:var(--bg-secondary)">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">FAQ</span>
+        <h2>Câu hỏi <span class="gradient-text">thường gặp</span></h2>
+      </div>
+      <div class="faq-container">
+        <div class="faq-item reveal">
+          <button class="faq-question"><span>Tôi đã thuê chạy ads rồi mà lead vẫn rác, có gì khác?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>Khác ở phễu. Phần lớn dịch vụ chỉ chạy lớp BOFU đẩy form. Lead rác sinh ra vì thiếu lớp lọc và nuôi ở giữa. Combo này xây đủ 3 giai đoạn cộng remarketing nên chất lượng lead lọc tốt hơn ngay từ đầu vào.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question"><span>Ngân sách nhỏ có làm được không?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>Được. Dưới 15 triệu áp phí quản trị sàn cố định 3 triệu. Buổi tư vấn sẽ tính giúp bạn mức ngân sách tối thiểu hợp lý theo ngành của bạn.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question"><span>Tôi không có sẵn content và hình ảnh thì sao?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>Combo 12 Post đã bao gồm cả nội dung lẫn thiết kế, frame thương hiệu và cover. Bạn không cần tự lo phần sáng tạo.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question"><span>Bao lâu thấy kết quả?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>Phễu cần thời gian gom dữ liệu và tối ưu. Tháng đầu là giai đoạn test và chuẩn hóa, các chỉ số rõ rệt dần từ đó. Lộ trình cụ thể sẽ trình bày trong buổi tư vấn.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question"><span>Khác gì so với việc tôi tự thuê một bạn marketing in-house?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-answer"><p>Bạn nhận cả ekip content, thiết kế, vận hành ads và tối ưu, thay vì phụ thuộc một người. Chi phí và rủi ro nhân sự thấp hơn.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section>
+    <div class="container">
+      <div class="final-cta-container reveal">
+        <h2>Đặt lịch 30 phút. Nhận audit nhanh fanpage và ngân sách của bạn.</h2>
+        <p>Bạn sẽ ra về với bức tranh rõ: phễu đang hổng ở đâu, CPL tối ưu được tới đâu, và combo nào hợp giai đoạn hiện tại. Không ràng buộc.</p>
+        <a href="#form" class="btn-white">Đặt lịch tư vấn 1-1 ngay</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section class="form-section" id="form">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Đặt lịch tư vấn</span>
+        <h2>Để lại thông tin, <span class="gradient-text">chúng tôi gọi lại trong 24h</span></h2>
+        <p>Buổi tư vấn 1-1 miễn phí, kèm audit nhanh fanpage hiện tại của bạn.</p>
+      </div>
+      <div class="form-wrapper reveal">
+        <div class="form-container glass">
+          <div class="form-fields-wrap">
+            <h3 class="form-title">Thông tin đặt lịch</h3>
+            <p class="form-subtitle">Vui lòng điền đầy đủ để chúng tôi chuẩn bị đúng nội dung tư vấn.</p>
+            <form id="regForm" class="form-fields" novalidate>
+              <div class="hp-field" aria-hidden="true">
+                <label for="website">Website</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+              <div class="form-group">
+                <label for="fullname">Họ và tên *</label>
+                <input type="text" id="fullname" name="fullname" placeholder="VD: Nguyễn Văn A" required>
+                <div class="form-error" role="alert" aria-live="polite">Vui lòng nhập họ tên</div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="VD: email@gmail.com" required inputmode="email">
+                <div class="form-error" role="alert" aria-live="polite">Vui lòng nhập email hợp lệ</div>
+              </div>
+              <div class="form-group">
+                <label for="phone">Số điện thoại / Zalo *</label>
+                <input type="tel" id="phone" name="phone" placeholder="VD: 0901234567" required inputmode="tel">
+                <div class="form-error" role="alert" aria-live="polite">Vui lòng nhập số điện thoại hợp lệ</div>
+              </div>
+              <!-- ============================================================
+                   [CUSTOM-FIELDS] Dropdown nganh/linh vuc - select required.
+                   Vi co <select required>, JS validate dung querySelectorAll('[required]').
+                   ============================================================ -->
+              <div class="form-group">
+                <label for="category">Ngành / lĩnh vực của bạn *</label>
+                <select id="category" name="category" required>
+                  <option value="">-- Chọn ngành --</option>
+                  <option value="ngoai-ngu">Ngoại ngữ</option>
+                  <option value="du-hoc-xkld">Du học / Xuất khẩu lao động</option>
+                  <option value="dao-tao-nghe-cong-nghe">Đào tạo nghề - công nghệ</option>
+                  <option value="ky-nang-mem-mc">Kỹ năng mềm / MC</option>
+                  <option value="luyen-thi-hoc-thuat">Luyện thi - học thuật</option>
+                  <option value="mam-non-pho-thong">Mầm non - phổ thông</option>
+                  <option value="dao-tao-doanh-nghiep">Đào tạo doanh nghiệp</option>
+                  <option value="khac">Khác</option>
+                </select>
+                <div class="form-error" role="alert" aria-live="polite">Vui lòng chọn ngành/lĩnh vực</div>
+              </div>
+              <button type="submit" class="form-submit" id="submitBtn">
+                <svg class="spinner" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
+                <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                <span class="btn-text">Đặt lịch tư vấn miễn phí</span>
+              </button>
+              <p class="form-note">Thông tin của bạn được bảo mật theo Chính sách bảo mật. Không spam.</p>
+            </form>
+          </div>
+          <div class="form-thanks" id="formThanks">
+            <div class="confirmed-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h3>Cảm ơn bạn đã đặt lịch!</h3>
+            <p>Chúng tôi sẽ liên hệ trong vòng 24h qua số điện thoại bạn vừa cung cấp để xác nhận lịch tư vấn.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-text">Inno<span class="gradient-text">Labs</span></span>
+        <p><strong>CÔNG TY TNHH INNO LABS VIỆT NAM</strong></p>
+        <p>MST: 0319246907</p>
+        <div class="addr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Tầng 7 Centre Point, 106 Nguyễn Văn Trỗi, P. Phú Nhuận, TP. HCM</span></div>
+        <p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;color:var(--primary)"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Hotline: 085 7777 030 - Tư vấn: 039 752 3883</p>
+        <p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;color:var(--primary)"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> info@innolabs.vn - innolabs.vn</p>
+        <p style="margin-top:.4rem;font-size:.85rem;color:var(--text-muted)">Giờ làm việc: 8:00 - 18:00, Thứ 2 - Thứ 7 (trừ ngày lễ)</p>
+      </div>
+      <div class="footer-col">
+        <h4>InnoLabs</h4>
+        <a href="https://innolabs.vn" target="_blank" rel="noopener">Giới thiệu</a>
+        <a href="https://innolabs.vn" target="_blank" rel="noopener">Liên hệ</a>
+        <a href="https://innolabs.vn" target="_blank" rel="noopener">Tuyển dụng</a>
+        <a href="https://innolabs.vn" target="_blank" rel="noopener">Dự án thực tế</a>
+      </div>
+      <div class="footer-col">
+        <h4>Dịch vụ</h4>
+        <a href="https://innolabs.vn" target="_blank" rel="noopener">Digital Marketing Growth</a>
+        <a href="https://innolabs.vn" target="_blank" rel="noopener">Technology Solutions</a>
+        <a href="https://innolabs.vn" target="_blank" rel="noopener">AI &amp; Automation Solutions</a>
+      </div>
+      <div class="footer-col">
+        <h4>Chính sách</h4>
+        <a href="dieu-khoan-su-dung.html" target="_blank" rel="noopener">Điều khoản sử dụng</a>
+        <a href="chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách bảo mật</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">Copyright 2026 &copy; InnoLabs. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // ===== Theme =====
+    function initTheme(){var s=localStorage.getItem('theme');var d=window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.setAttribute('data-theme',s||(d?'dark':'light'));}
+    initTheme();
+    document.getElementById('themeToggle').addEventListener('click',function(){var c=document.documentElement.getAttribute('data-theme');var n=c==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);localStorage.setItem('theme',n);});
+
+    // ===== Header scroll =====
+    var header=document.getElementById('header');
+    window.addEventListener('scroll',function(){header.classList.toggle('scrolled',window.scrollY>50);});
+
+    // ===== Reveal =====
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('active');});},{threshold:.1,rootMargin:'0px 0px -80px 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});
+
+    // ===== Mobile menu drawer =====
+    var menuToggle=document.getElementById('menuToggle');
+    var mobileNav=document.getElementById('mobileNav');
+    var mobileOverlay=document.getElementById('mobileOverlay');
+    var mobileNavClose=document.getElementById('mobileNavClose');
+    function openMenu(){mobileNav.classList.add('open');mobileOverlay.classList.add('open');menuToggle.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+    function closeMenu(){mobileNav.classList.remove('open');mobileOverlay.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+    menuToggle.addEventListener('click',openMenu);
+    mobileNavClose.addEventListener('click',closeMenu);
+    mobileOverlay.addEventListener('click',closeMenu);
+    mobileNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu);});
+
+    // ===== Smooth anchors (offset header) =====
+    document.querySelectorAll('a[href^="#"]').forEach(function(l){
+      l.addEventListener('click',function(e){
+        var href=this.getAttribute('href'); if(href==='#') return;
+        var t=document.querySelector(href);
+        if(t){
+          e.preventDefault();
+          var headerH=document.getElementById('header').offsetHeight||70;
+          var y=t.getBoundingClientRect().top+window.pageYOffset-headerH-10;
+          window.scrollTo({top:y,behavior:'smooth'});
+        }
+      });
+    });
+
+    // ===== FAQ accordion =====
+    document.querySelectorAll('.faq-question').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        var item=this.parentElement;
+        var wasOpen=item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(function(el){el.classList.remove('open');});
+        if(!wasOpen)item.classList.add('open');
+      });
+    });
+
+    // ===== Stats counter =====
+    function animateCounters(){
+      document.querySelectorAll('[data-count]').forEach(function(el){
+        var target=parseInt(el.dataset.count);var suffix=el.dataset.suffix||'';
+        var current=0;var duration=1600;var step=target/(duration/16);
+        var timer=setInterval(function(){
+          current+=step;
+          if(current>=target){el.textContent=target.toLocaleString()+suffix;clearInterval(timer);}
+          else el.textContent=Math.floor(current).toLocaleString()+suffix;
+        },16);
+      });
+    }
+    var statsObserver=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){animateCounters();statsObserver.unobserve(e.target);}});},{threshold:.3});
+    var sg=document.getElementById('statsGrid');if(sg)statsObserver.observe(sg);
+
+    // ===== Meta tracking helpers =====
+    function getCookie(n){var m=document.cookie.match(new RegExp('(^| )'+n+'=([^;]+)'));return m?decodeURIComponent(m[2]):'';}
+    function getFbc(){var c=getCookie('_fbc');if(c)return c;var p=new URLSearchParams(window.location.search);var fb=p.get('fbclid');if(fb){c='fb.1.'+Date.now()+'.'+fb;document.cookie='_fbc='+c+'; max-age='+(90*24*60*60)+'; path=/; SameSite=Lax';return c;}return '';}
+    function getFbp(){var c=getCookie('_fbp');if(c)return c;var r=Math.floor(Math.random()*2147483647);c='fb.1.'+Date.now()+'.'+r;document.cookie='_fbp='+c+'; max-age='+(90*24*60*60)+'; path=/; SameSite=Lax';return c;}
+    var userIP='';var ipResolved=false;
+    function tryCloudflare(){return fetch('https://www.cloudflare.com/cdn-cgi/trace',{cache:'no-store'}).then(function(r){return r.text();}).then(function(t){var m=t.match(/ip=([^\n]+)/);if(m&&m[1])return m[1].trim();return Promise.reject('no ip');});}
+    function tryIpify(){return fetch('https://api.ipify.org?format=json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){if(d&&d.ip)return d.ip;return Promise.reject('no ip');});}
+    function tryIpinfo(){return fetch('https://ipinfo.io/json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){if(d&&d.ip)return d.ip;return Promise.reject('no ip');});}
+    tryCloudflare().catch(function(){return tryIpify();}).catch(function(){return tryIpinfo();}).then(function(ip){userIP=ip;}).catch(function(){}).then(function(){ipResolved=true;});
+
+    function generateCode(){var ch='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';var a=new Uint8Array(32);window.crypto.getRandomValues(a);var c='';for(var i=0;i<32;i++)c+=ch[a[i]%ch.length];return c;}
+
+    // ===== Form =====
+    var regForm=document.getElementById('regForm');
+    var submitBtn=document.getElementById('submitBtn');
+    function validateField(i){var g=i.closest('.form-group');if(!g)return true;var ok=true;var v=(i.value||'').trim();if(i.required&&!v)ok=false;else if(i.type==='email'&&v)ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/i.test(v);else if(i.type==='tel'&&v)ok=/^(0[0-9]{9}|\+84[0-9]{9})$/.test(v);if(ok){g.classList.remove('has-error');i.classList.remove('error');}else{g.classList.add('has-error');i.classList.add('error');}return ok;}
+    // Co <select required> -> dung [required] (khong chi input[required])
+    regForm.querySelectorAll('[required]').forEach(function(i){i.addEventListener('blur',function(){validateField(this);});i.addEventListener('change',function(){if(this.classList.contains('error'))validateField(this);});i.addEventListener('input',function(){if(this.classList.contains('error'))validateField(this);});});
+
+    // ==== CONFIG - TU DOI khi deploy ====
+    // Storage = Google Sheet qua Apps Script Web App. Dan URL /exec sau khi deploy GAS.
+    var WEBHOOK_URL = 'https://script.google.com/macros/s/YOUR_DEPLOY_ID/exec';
+    // Secret friction layer chong bot - PHAI khop SECRET_TOKEN trong code GAS
+    var GAS_SECRET  = 'YOUR-RANDOM-32-CHAR-STRING';
+
+    function waitForIP(cb){if(ipResolved){cb();return;}var waited=0;var iv=setInterval(function(){waited+=100;if(ipResolved||waited>=2000){clearInterval(iv);cb();}},100);}
+
+    regForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(submitBtn.disabled)return;
+      if(document.getElementById('website').value)return; // honeypot
+      var ok=true;
+      regForm.querySelectorAll('[required]').forEach(function(i){if(!validateField(i))ok=false;});
+      if(!ok)return;
+
+      submitBtn.classList.add('loading');submitBtn.disabled=true;
+
+      waitForIP(function(){
+      var eventId='lead_'+Date.now()+'_'+Math.random().toString(36).substr(2,9);
+      var regCode=generateCode();
+      var queryParams=new URLSearchParams(window.location.search);
+      var payload={
+        event:'lead',
+        secret:GAS_SECRET,
+        fullname:document.getElementById('fullname').value.trim(),
+        email:document.getElementById('email').value.trim(),
+        phone:document.getElementById('phone').value.trim(),
+        category:document.getElementById('category').value,
+        code:regCode,
+        timestamp:new Date().toISOString(),
+        event_time:Math.floor(Date.now()/1000),
+        event_id:eventId,
+        fbc:getFbc(),fbp:getFbp(),
+        fbclid:queryParams.get('fbclid')||'',
+        client_user_agent:navigator.userAgent||'',
+        client_ip_address:userIP,
+        event_source_url:window.location.href,
+        action_source:'website',
+        event_name:'Lead',
+        utm_source:queryParams.get('utm_source')||'',
+        utm_medium:queryParams.get('utm_medium')||'',
+        utm_campaign:queryParams.get('utm_campaign')||'',
+        utm_content:queryParams.get('utm_content')||'',
+        utm_term:queryParams.get('utm_term')||'',
+        ref:queryParams.get('ref')||''
+      };
+
+      // KHONG goi Meta Conversions API o day - storage Google Sheet chi luu Sheet.
+      // Pixel browser-side van fire voi cung event_id de sau nay co the dedup neu chuyen webhook.
+      // Content-Type text/plain de ne CORS preflight cua GAS Web App.
+      fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)})
+        .then(function(r){
+          submitBtn.classList.remove('loading');
+          if(r.ok){
+            if(typeof fbq!=='undefined')fbq('track','Lead',{content_name:document.title,content_category:payload.category},{eventID:eventId});
+            // Lead-only: an form, hien thank-you
+            document.querySelector('.form-fields-wrap').style.display='none';
+            document.getElementById('formThanks').classList.add('active');
+          }else{
+            submitBtn.disabled=false;
+            alert('Gửi đăng ký thất bại. Vui lòng thử lại nhé!');
+          }
+        })
+        .catch(function(err){
+          submitBtn.classList.remove('loading');submitBtn.disabled=false;
+          alert('Lỗi kết nối. Vui lòng thử lại nhé!');
+          console.error(err);
+        });
+      }); // end waitForIP
+    });
+  </script>
+</body>
+</html>
